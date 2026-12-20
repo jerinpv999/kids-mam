@@ -1,0 +1,24 @@
+# Compiles llama-server from source inside Docker, for the CPU of the machine that builds it.
+# Same result as scripts/build-llama-cpp.sh, without needing git, cmake or a compiler on the host (e.g. Windows).
+# Used by docker-compose.build.yml.
+FROM ubuntu:24.04 AS build
+ARG LLAMA_CPP_REF=master
+ARG BUILD_JOBS=4
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates git cmake build-essential libssl-dev
+RUN git init -q /src && cd /src \
+    && git fetch -q --depth 1 https://github.com/ggml-org/llama.cpp "${LLAMA_CPP_REF}" \
+    && git checkout -q FETCH_HEAD
+RUN cmake -S /src -B /src/build -DCMAKE_BUILD_TYPE=Release -DGGML_NATIVE=ON -DBUILD_SHARED_LIBS=OFF \
+        -DLLAMA_BUILD_TESTS=OFF -DLLAMA_BUILD_EXAMPLES=OFF \
+    && cmake --build /src/build --target llama-server -j "${BUILD_JOBS}"
+
+FROM ubuntu:24.04
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates curl libgomp1 libssl3t64 \
+    && rm -rf /var/lib/apt/lists/*
+COPY --from=build /src/build/bin/llama-server /app/llama-server
+COPY entrypoint.sh /entrypoint.sh
+# strip Windows line endings, which would stop the script from starting
+RUN sed -i 's/\r$//' /entrypoint.sh && chmod +x /entrypoint.sh
+ENV LLAMA_CACHE=/models/cache
+EXPOSE 8080
+ENTRYPOINT ["/entrypoint.sh"]

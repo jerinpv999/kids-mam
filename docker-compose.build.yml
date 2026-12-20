@@ -1,0 +1,16 @@
+# Everything in Docker, with llama.cpp compiled from source for this CPU. Nothing to build on the host (Windows friendly):
+#   docker compose -f docker-compose.yml -f docker-compose.build.yml up -d --build
+# Needs Docker Compose 2.24 or newer.
+services:
+  llm:
+    profiles: !reset []   # start llm with a plain `up`, no --profile needed
+    build:
+      context: ./llm
+      dockerfile: Dockerfile.source
+      args:
+        LLAMA_CPP_REF: ${LLAMA_CPP_REF:-master}
+        BUILD_JOBS: ${BUILD_JOBS:-4}   # lower this if the build runs out of memory
+
+  backend:
+    environment:
+      LLM_BASE_URL: http://llm:8080

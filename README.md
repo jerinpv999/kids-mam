@@ -49,6 +49,21 @@ Networks: `frontend` (ui ↔ backend), `data` (backend ↔ mongo). The backend r
 
 ## Quick start
 
+**Windows, or no build tools:** let Docker compile llama.cpp and run everything. Only Docker Desktop is needed.
+Copy `.env.example` to `.env`, set `JWT_SECRET` (a long random string) and `MONGO_PASSWORD`, then run:
+
+```powershell
+docker compose -f docker-compose.yml -f docker-compose.build.yml up -d --build
+```
+
+The first build takes a while and the first start downloads the model. Follow it with `docker compose logs -f llm`.
+Use the same two `-f` options for later commands such as `down`. If the build runs out of memory, set `BUILD_JOBS=2`
+in `.env`. This is a CPU build; for an NVIDIA GPU use the prebuilt CUDA image instead:
+`docker compose -f docker-compose.yml -f docker-compose.gpu.yml --profile docker-llm up -d --build`
+(with `LLM_BASE_URL=http://llm:8080` in `.env`).
+
+On Linux, with the server run directly on the host:
+
 ```bash
 make llm-build          # once: build llama-server for this CPU (or: make llm-build-cuda)
 make llm                # terminal 1: start the model server on the host (port 8081)
