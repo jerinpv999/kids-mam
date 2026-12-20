@@ -1,0 +1,138 @@
+name: kids-mam
+
+# Separate services, each in its own container:
+#   ui      (React app on nginx)  -> load-balances /api over all backend replicas; the only public port
+#   backend (Go API, stateless)   -> runs as several replicas (BACKEND_REPLICAS); talks to llm and mongo
+#   llm     (llama.cpp server)    -> runs DIRECTLY on the host by default (scripts/run-llm.sh) for best speed;
+#                                    the Docker version is optional: `docker compose --profile docker-llm up -d`
+#   mongo   (MongoDB)             -> accounts, classes, chat/learn history, tests, marks; only backend can reach it
+# Plus an optional trainer (profile "train") that fine-tunes Qwen and writes the GGUF to ./models.
+
+services:
+  ui:
+    build: ./ui
+    ports:
+      - "${UI_PORT:-3000}:80"
+    environment:
+      BACKEND_URL: http://backend:8080
+    depends_on:
+      backend:
+        condition: service_healthy
+    networks: [frontend]
+    restart: unless-stopped
+
+  backend:
+    build: ./backend
+    environment:
+      PORT: "8080"
+      # Default: llama-server running directly on this machine (scripts/run-llm.sh, port 8081).
+      # Using the optional Docker llm instead? Set LLM_BASE_URL=http://llm:8080 in .env.
+      LLM_BASE_URL: ${LLM_BASE_URL:-http://host.docker.internal:8081}
+      LLM_MODEL: ${MODEL_ALIAS:-kidsmam}
+      LLM_MAX_TOKENS: ${LLM_MAX_TOKENS:-512}
+      LLM_CHILD_MAX_TOKENS: ${LLM_CHILD_MAX_TOKENS:-220}
+      LLM_VOICE_MAX_TOKENS: ${LLM_VOICE_MAX_TOKENS:-120}
+      LLM_TEMPERATURE: ${LLM_TEMPERATURE:-0.6}
+      LLM_TIMEOUT_SECONDS: ${LLM_TIMEOUT_SECONDS:-180}
+      ALLOWED_ORIGINS: ${ALLOWED_ORIGINS:-*}
+      RATE_LIMIT_PER_MIN: ${RATE_LIMIT_PER_MIN:-60}
+      STORE: mongo
+      # The backend builds the connection string and escapes the password, so any characters are safe.
+      MONGO_HOST: mongo:27017
+      MONGO_USER: ${MONGO_USER:-kidsmam}
+      MONGO_PASSWORD: ${MONGO_PASSWORD:-change-me-please}
+      MONGO_AUTH_SOURCE: admin
+      MONGO_DB: ${MONGO_DB:-kidsmam}
+      JWT_SECRET: ${JWT_SECRET:?set JWT_SECRET in .env (a long random string)}
+      TOKEN_TTL_HOURS: ${TOKEN_TTL_HOURS:-336}
+    deploy:
+      replicas: ${BACKEND_REPLICAS:-2}   # stateless: scale with `docker compose up -d --scale backend=4`
+      resources:
+        limits:
+          memory: 256m
+    extra_hosts:
+      - "host.docker.internal:host-gateway"   # lets the container reach llama-server on the host (Linux too)
+    depends_on:
+      mongo:
+        condition: service_healthy
+    networks: [frontend, ai, data]
+    restart: unless-stopped
+
+  mongo:
+    image: mongo:8.0
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: ${MONGO_USER:-kidsmam}
+      MONGO_INITDB_ROOT_PASSWORD: ${MONGO_PASSWORD:-change-me-please}
+    volumes:
+      - mongo-data:/data/db
+    networks: [data]      # private: only the backend can reach the database
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping').ok"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 20s
+    restart: unless-stopped
+
+  llm:
+    profiles: ["docker-llm"]   # optional; by default llama-server runs on the host (see README)
+    build:
+      context: ./llm
+      args:
+        LLAMA_IMAGE: ${LLAMA_IMAGE:-ghcr.io/ggml-org/llama.cpp:server}
+    environment:
+      MODEL_FILE: /models/${GGUF_NAME:-kidsmam-q4_k_m.gguf}
+      BASE_GGUF_HF: ${BASE_GGUF_HF:-Qwen/Qwen3-4B-GGUF:Q4_K_M}
+      MODEL_ALIAS: ${MODEL_ALIAS:-kidsmam}
+      CTX_SIZE: ${CTX_SIZE:-4096}
+      PARALLEL: ${PARALLEL:-2}
+      GPU_LAYERS: ${GPU_LAYERS:-0}
+      EXTRA_ARGS: ${LLM_EXTRA_ARGS:-}
+    volumes:
+      - ./models:/models
+    networks: [ai]       # not on the frontend network and no published port
+    healthcheck:
+      test: ["CMD", "curl", "-fs", "http://localhost:8080/health"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 600s  # first start downloads the base model
+    restart: unless-stopped
+
+  trainer:
+    build: ./trainer
+    profiles: ["train"]
+    environment:
+      BASE_MODEL: ${BASE_MODEL:-Qwen/Qwen3-4B}
+      EPOCHS: ${EPOCHS:-3}
+      LEARNING_RATE: ${LEARNING_RATE:-1e-4}
+      BATCH_SIZE: ${BATCH_SIZE:-4}
+      GRAD_ACCUM: ${GRAD_ACCUM:-4}
+      MAX_LEN: ${MAX_LEN:-1024}
+      LORA_R: ${LORA_R:-16}
+      LOAD_4BIT: ${LOAD_4BIT:-auto}
+      QUANT: ${QUANT:-Q4_K_M}
+      GGUF_NAME: ${GGUF_NAME:-kidsmam-q4_k_m.gguf}
+      HF_TOKEN: ${HF_TOKEN:-}
+    volumes:
+      - ./trainer/data:/data:ro
+      - ./trainer/output:/work/out
+      - ./models:/models
+      - hf-cache:/hf-cache
+    shm_size: "8gb"
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+
+networks:
+  frontend: {}
+  ai: {}
+  data: {}
+
+volumes:
+  hf-cache: {}
+  mongo-data: {}

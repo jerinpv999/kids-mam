@@ -1,0 +1,10 @@
+.env
+models/*.gguf
+models/cache/
+trainer/output/
+trainer/data/raw/
+ui/node_modules/
+ui/dist/
+trainer/.venv/
+trainer/tools/
+trainer/eval/results/

@@ -1,0 +1,8 @@
+transformers>=5.2,<6
+peft>=0.18,<1
+datasets>=3.0
+accelerate>=1.0
+bitsandbytes>=0.45; platform_machine == "x86_64" or platform_machine == "AMD64"
+safetensors
+sentencepiece
+protobuf

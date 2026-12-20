@@ -1,0 +1,16 @@
+{
+  "_help": "Optional. Copy to macaw.json next to macaw.glb only if your own macaw needs it. Remove any line you don't need; names are found automatically otherwise.",
+  "jawBone": "jaw",
+  "jawAxis": [1, 0, 0],
+  "jawOpenDegrees": 45,
+  "headBone": "head",
+  "wingBones": ["wing.L", "wing.R"],
+  "mouthMorph": "beakOpen",
+  "blinkMorph": "blink",
+  "clips": { "idle": "Idle", "talk": "Talk", "happy": "Happy", "wave": "Wave" },
+  "rotationY": 0,
+  "scale": 1,
+  "position": [0, 0, 0],
+  "frameHeight": 1.6,
+  "lookAt": 0.72
+}

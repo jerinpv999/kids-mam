@@ -1,0 +1,28 @@
+# systemd service: start the Kids Mam model server (llama-server) at boot, outside Docker.
+#
+# Install (edit User and WorkingDirectory first):
+#   sudo cp scripts/kidsmam-llm.service /etc/systemd/system/
+#   sudo systemctl daemon-reload
+#   sudo systemctl enable --now kidsmam-llm
+#   journalctl -u kidsmam-llm -f        # logs
+#
+# After copying a newly trained model into models/:  sudo systemctl restart kidsmam-llm
+
+[Unit]
+Description=Kids Mam model server (llama.cpp llama-server)
+After=network-online.target docker.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=kidsmam
+WorkingDirectory=/opt/kids-mam
+ExecStart=/opt/kids-mam/scripts/run-llm.sh
+Restart=on-failure
+RestartSec=5
+# keep the model in memory and give it priority on a busy server
+LimitMEMLOCK=infinity
+Nice=-5
+
+[Install]
+WantedBy=multi-user.target

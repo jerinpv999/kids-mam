@@ -1,0 +1,659 @@
+{
+  "Pre-KG": [
+    {
+      "id": "prekg-red-ball",
+      "title": "Chintu's Red Ball",
+      "emoji": "🔴",
+      "theme": "Colours",
+      "minutes": 1,
+      "pages": [
+        "Chintu has a ball.",
+        "The ball is red. Red like an apple!",
+        "Bounce, bounce, bounce goes the ball.",
+        "Chintu rolls the ball to Amma. Amma rolls it back.",
+        "Chintu laughs. Ha ha ha!"
+      ],
+      "moral": "Playing together is fun.",
+      "questions": [
+        "What colour is the ball?",
+        "Who plays with Chintu?",
+        "What else is red?"
+      ]
+    },
+    {
+      "id": "prekg-moo-cow",
+      "title": "Who Says Moo?",
+      "emoji": "🐄",
+      "theme": "Animal sounds",
+      "minutes": 1,
+      "pages": [
+        "Riya goes to the farm with Nani.",
+        "\"Quack, quack!\" says the duck.",
+        "\"Cluck, cluck!\" says the hen.",
+        "\"Moo, moo!\" says the cow. The cow gives us milk.",
+        "Riya says, \"Thank you, cow!\""
+      ],
+      "moral": "Animals are our friends.",
+      "questions": [
+        "What does the duck say?",
+        "Which animal gives us milk?",
+        "Can you say moo?"
+      ]
+    },
+    {
+      "id": "prekg-wash-hands",
+      "title": "Bubbles for Bunny",
+      "emoji": "🐰",
+      "theme": "Good habits",
+      "minutes": 1,
+      "pages": [
+        "Bunny wants to eat a carrot.",
+        "\"Wait, Bunny!\" says Mama. \"Wash your hands first.\"",
+        "Soap and water. Rub, rub, rub!",
+        "Look! So many bubbles!",
+        "Clean hands. Now Bunny eats the carrot. Crunch!"
+      ],
+      "moral": "Wash your hands before you eat.",
+      "questions": [
+        "What does Bunny want to eat?",
+        "What do we use to wash hands?",
+        "When should we wash our hands?"
+      ]
+    },
+    {
+      "id": "prekg-moon",
+      "title": "Good Night, Moon",
+      "emoji": "🌙",
+      "theme": "Day and night",
+      "minutes": 1,
+      "pages": [
+        "The sun goes down. It is night.",
+        "The moon comes up. It is round and white.",
+        "Little stars twinkle, twinkle.",
+        "Aarav drinks his milk and brushes his teeth.",
+        "\"Good night, moon!\" says Aarav. He goes to sleep."
+      ],
+      "moral": "Night is time to rest.",
+      "questions": [
+        "What comes up at night?",
+        "What does Aarav do before bed?",
+        "What do the stars do?"
+      ]
+    },
+    {
+      "id": "prekg-lalu-elephant",
+      "title": "Lalu the Little Elephant",
+      "emoji": "🐘",
+      "theme": "Kerala · Animals",
+      "minutes": 1,
+      "pages": [
+        "Lalu is a baby elephant.",
+        "He lives near a big river in Kerala.",
+        "Lalu sprays water with his trunk. Splash!",
+        "His friends the ducks laugh. Quack, quack!",
+        "Lalu and the ducks play all day."
+      ],
+      "moral": "Friends make every day happy.",
+      "questions": [
+        "Where does Lalu live?",
+        "What does Lalu do with his trunk?",
+        "Who are Lalu's friends?"
+      ]
+    },
+    {
+      "id": "prekg-kunjipoocha",
+      "title": "കുഞ്ഞിപ്പൂച്ച (The Little Cat)",
+      "emoji": "🐱",
+      "theme": "Malayalam · Manners",
+      "minutes": 1,
+      "pages": [
+        "ഒരു കുഞ്ഞിപ്പൂച്ച ഉണ്ടായിരുന്നു.",
+        "അതിന്റെ പേര് മിന്നു.",
+        "മിന്നുവിന് വിശന്നു.",
+        "അമ്മ മിന്നുവിന് പാൽ കൊടുത്തു.",
+        "മിന്നു പാൽ കുടിച്ചു. \"മ്യാവൂ, നന്ദി!\""
+      ],
+      "moral": "നന്ദി പറയാൻ മറക്കരുത്. (Don't forget to say thank you.)",
+      "questions": [
+        "പൂച്ചയുടെ പേര് എന്താണ്?",
+        "അമ്മ എന്ത് കൊടുത്തു?",
+        "Say thank you in Malayalam!"
+      ]
+    },
+    {
+      "id": "prekg-song-animals",
+      "title": "Hop Like a Frog (Action Song)",
+      "emoji": "🐸",
+      "theme": "Action song",
+      "minutes": 1,
+      "pages": [
+        "Hop, hop, hop like a frog! 🐸",
+        "Stomp, stomp, stomp like an elephant! 🐘",
+        "Flap, flap, flap like a bird! 🐦",
+        "Wiggle, wiggle, wiggle like a worm! 🪱",
+        "Now sit down, and rest like a cat. Shhh! 🐱"
+      ],
+      "moral": "Moving our body makes us strong.",
+      "questions": [
+        "Which animal hops?",
+        "Show me how an elephant stomps!",
+        "Which animal was your favourite?"
+      ]
+    }
+  ],
+  "LKG": [
+    {
+      "id": "lkg-thirsty-sparrow",
+      "title": "The Thirsty Sparrow",
+      "emoji": "🐦",
+      "theme": "Thinking and trying",
+      "minutes": 2,
+      "pages": [
+        "It was a hot summer day. Chinki the sparrow was very thirsty.",
+        "She saw a matka. There was a little water at the bottom.",
+        "Chinki tried to drink, but her beak could not reach the water.",
+        "Chinki thought and thought. Then she saw small pebbles.",
+        "She dropped the pebbles into the matka, one by one. Plop! Plop! Plop!",
+        "Slowly the water came up. Chinki drank and drank. \"Ahh!\""
+      ],
+      "moral": "Think and try. Never give up.",
+      "questions": [
+        "Why was Chinki sad?",
+        "What did she put in the matka?",
+        "What happened to the water?"
+      ]
+    },
+    {
+      "id": "lkg-sharing-tiffin",
+      "title": "Raju Shares His Tiffin",
+      "emoji": "🍱",
+      "theme": "Sharing",
+      "minutes": 2,
+      "pages": [
+        "Raju opened his tiffin. Yummy aloo parathas!",
+        "His friend Sana sat quietly. She had forgotten her lunch box.",
+        "Raju broke his paratha into two pieces.",
+        "\"Here, Sana. Let us eat together,\" he said.",
+        "Sana smiled a big smile.",
+        "The next day, Sana brought a sweet banana for Raju."
+      ],
+      "moral": "Sharing makes everyone happy.",
+      "questions": [
+        "What was in Raju's tiffin?",
+        "Why was Sana sad?",
+        "What did Sana bring the next day?"
+      ]
+    },
+    {
+      "id": "lkg-seed",
+      "title": "Meera's Little Seed",
+      "emoji": "🌱",
+      "theme": "Plants",
+      "minutes": 2,
+      "pages": [
+        "Meera planted a tiny seed in a pot of soil.",
+        "Every morning she gave it a little water.",
+        "She kept the pot in the sunlight.",
+        "One day, Meera saw a small green leaf! She clapped her hands.",
+        "Day by day, the plant grew taller and taller.",
+        "Soon, a yellow flower opened. \"My plant!\" said Meera."
+      ],
+      "moral": "Care and patience help things grow.",
+      "questions": [
+        "What did Meera plant?",
+        "What does a plant need?",
+        "What colour was the flower?"
+      ]
+    },
+    {
+      "id": "lkg-hathi-hindi",
+      "title": "हाथी और चींटी (The Elephant and the Ant)",
+      "emoji": "🐘",
+      "theme": "Kindness (Hindi)",
+      "minutes": 2,
+      "pages": [
+        "एक बड़ा हाथी था। एक छोटी चींटी थी।",
+        "हाथी ने कहा, \"तुम बहुत छोटी हो!\"",
+        "एक दिन हाथी के पैर में काँटा चुभ गया। हाथी रोने लगा।",
+        "चींटी आई और धीरे-धीरे काँटा बाहर निकाल दिया।",
+        "हाथी ने कहा, \"धन्यवाद, दोस्त! तुम छोटी हो, पर बहुत बहादुर हो।\""
+      ],
+      "moral": "छोटा हो या बड़ा, सब मदद कर सकते हैं। (Big or small, everyone can help.)",
+      "questions": [
+        "हाथी को क्या चुभा?",
+        "किसने मदद की?",
+        "Who was small and who was big?"
+      ]
+    },
+    {
+      "id": "lkg-pookalam",
+      "title": "Ammu's Pookalam",
+      "emoji": "🌼",
+      "theme": "Kerala · Onam",
+      "minutes": 2,
+      "pages": [
+        "Onam was here! Ammu woke up early.",
+        "She went to the garden with Achan.",
+        "They picked yellow, orange and white flowers.",
+        "Ammu made a round pookalam in front of the house.",
+        "Everyone wore new clothes and ate a big sadya on a banana leaf.",
+        "\"Happy Onam!\" said Ammu to all her friends."
+      ],
+      "moral": "Festivals are for sharing joy together.",
+      "questions": [
+        "Which festival was it?",
+        "What did Ammu make with flowers?",
+        "Where did they eat the sadya?"
+      ]
+    },
+    {
+      "id": "lkg-song-cleanup",
+      "title": "The Clean-Up Song (Action Song)",
+      "emoji": "🧺",
+      "theme": "Action song",
+      "minutes": 1,
+      "pages": [
+        "Clean up, clean up, everybody clean up! 🧹",
+        "Blocks go in the basket. 🧱",
+        "Books go on the shelf. 📚",
+        "Crayons in the box, and chairs pushed in. 🖍️",
+        "Clean up, clean up, now our room is neat! ✨"
+      ],
+      "moral": "We take care of our classroom together.",
+      "questions": [
+        "Where do the blocks go?",
+        "Where do the books go?",
+        "What do you clean up at home?"
+      ]
+    },
+    {
+      "id": "lkg-meethe-aam",
+      "title": "मीठे आम (Sweet Mangoes)",
+      "emoji": "🥭",
+      "theme": "Hindi · Sharing",
+      "minutes": 2,
+      "pages": [
+        "राजू के बगीचे में एक आम का पेड़ था।",
+        "पेड़ पर पीले-पीले आम लगे थे।",
+        "राजू ने दो आम तोड़े।",
+        "उसने एक आम अपनी दोस्त मीना को दिया।",
+        "दोनों ने मिलकर मीठे आम खाए और खुश हुए।"
+      ],
+      "moral": "मिलकर खाने में ज़्यादा मज़ा है। (Sharing is more fun.)",
+      "questions": [
+        "पेड़ पर कौन से फल थे?",
+        "राजू ने आम किसको दिया?",
+        "What fruit do you like?"
+      ]
+    }
+  ],
+  "UKG": [
+    {
+      "id": "ukg-ant-dove",
+      "title": "The Ant and the Dove",
+      "emoji": "🕊️",
+      "theme": "Helping others",
+      "minutes": 3,
+      "pages": [
+        "One hot day, a little ant went to a pond to drink water.",
+        "Splash! She slipped and fell into the water. \"Help! Help!\" she cried.",
+        "A kind dove sitting on a tree saw her. The dove dropped a leaf near the ant.",
+        "The ant climbed onto the leaf and floated safely to the shore.",
+        "A few days later, a hunter came with a net to catch the dove.",
+        "The ant saw him. She ran fast and bit the hunter's foot. \"Ouch!\"",
+        "The hunter jumped, and the dove heard the noise and flew away safely.",
+        "The dove said, \"Thank you, little friend!\""
+      ],
+      "moral": "If you help others, they will help you too.",
+      "questions": [
+        "Where did the ant fall?",
+        "How did the dove help the ant?",
+        "How did the ant help the dove?",
+        "Have you ever helped a friend?"
+      ]
+    },
+    {
+      "id": "ukg-lost-puppy",
+      "title": "Arjun and the Lost Puppy",
+      "emoji": "🐶",
+      "theme": "Kindness and safety",
+      "minutes": 3,
+      "pages": [
+        "Arjun was coming home from school with his mother.",
+        "Near the gate, he heard a soft sound. \"Ku-ku-ku.\" A small puppy was crying.",
+        "Arjun wanted to pick it up, but he remembered: ask a grown-up first.",
+        "\"Mummy, look! The puppy is alone,\" he said.",
+        "Mummy gave the puppy some water in a bowl. The puppy drank it quickly.",
+        "Then Mummy called the animal shelter. Kind people came and took the puppy to a safe place.",
+        "A week later, they got a photo. The puppy had a new family and a red collar!",
+        "Arjun smiled. \"I helped the puppy find a home.\""
+      ],
+      "moral": "Be kind to animals, and always ask a grown-up for help.",
+      "questions": [
+        "What did Arjun hear?",
+        "Why did Arjun call his mother?",
+        "Where did the puppy go?",
+        "What would you do?"
+      ]
+    },
+    {
+      "id": "ukg-clean-classroom",
+      "title": "The Two-Minute Tidy-Up",
+      "emoji": "🧹",
+      "theme": "Teamwork",
+      "minutes": 3,
+      "pages": [
+        "After play time, the classroom was very messy.",
+        "Blocks were on the floor. Crayons were on the table. Books were on the chairs.",
+        "Teacher said, \"This will take a long time to clean. Who will help?\"",
+        "Riya said, \"I will put the blocks in the basket.\"",
+        "Kabir said, \"I will put the crayons in the box.\"",
+        "Ananya said, \"I will put the books on the shelf.\"",
+        "Everyone worked together. In two minutes, the room was clean and shiny!",
+        "Teacher said, \"Well done, team! Many hands make work easy.\""
+      ],
+      "moral": "When we work together, work becomes easy.",
+      "questions": [
+        "What was on the floor?",
+        "What did Kabir do?",
+        "How long did it take?",
+        "How do you help at home?"
+      ]
+    },
+    {
+      "id": "ukg-diwali-diya",
+      "title": "Priya's Diwali Diya",
+      "emoji": "🪔",
+      "theme": "Festivals",
+      "minutes": 3,
+      "pages": [
+        "Diwali was coming! Priya's house was full of happy noise.",
+        "Papa painted the walls. Dadi made laddoos. Mummy made a colourful rangoli.",
+        "Priya wanted to help too. \"What can I do?\" she asked.",
+        "Dadi gave her a small clay diya and some paints.",
+        "Priya painted it with red dots and yellow flowers.",
+        "On Diwali night, the family lit all the diyas. Priya's diya shone the brightest.",
+        "She took one plate of laddoos to their neighbour, Fatima Aunty.",
+        "Fatima Aunty hugged her. \"Happy Diwali, Priya!\" Everyone felt happy together."
+      ],
+      "moral": "Festivals are for sharing joy with everyone.",
+      "questions": [
+        "What did Dadi make?",
+        "How did Priya paint her diya?",
+        "Who did Priya share laddoos with?",
+        "Which festival do you like?"
+      ]
+    },
+    {
+      "id": "ukg-kakka-kudam",
+      "title": "കാക്കയും കുടവും (The Crow and the Pot)",
+      "emoji": "🐦‍⬛",
+      "theme": "Malayalam · Thinking",
+      "minutes": 2,
+      "pages": [
+        "ഒരു കാക്കയ്ക്ക് നല്ല ദാഹം ഉണ്ടായിരുന്നു.",
+        "കാക്ക ഒരു കുടം കണ്ടു. കുടത്തിൽ കുറച്ച് വെള്ളം മാത്രം.",
+        "കാക്കയുടെ കൊക്ക് വെള്ളത്തിൽ എത്തിയില്ല.",
+        "കാക്ക ചെറിയ കല്ലുകൾ കുടത്തിൽ ഇട്ടു.",
+        "വെള്ളം മുകളിലേക്ക് വന്നു. കാക്ക വെള്ളം കുടിച്ചു!"
+      ],
+      "moral": "ബുദ്ധി ഉപയോഗിച്ചാൽ വഴി കണ്ടെത്താം. (If we think, we can find a way.)",
+      "questions": [
+        "കാക്കയ്ക്ക് എന്ത് വേണമായിരുന്നു?",
+        "കാക്ക കുടത്തിൽ എന്ത് ഇട്ടു?",
+        "What would you do if you were thirsty?"
+      ]
+    },
+    {
+      "id": "ukg-boat-race",
+      "title": "The Big Boat Race",
+      "emoji": "🛶",
+      "theme": "Kerala · Teamwork",
+      "minutes": 3,
+      "pages": [
+        "Every year there is a big boat race on the backwaters of Kerala.",
+        "The snake boat is very long. Many people sit in it, one behind the other.",
+        "They all row together. Splash, splash, splash!",
+        "Kannan's team was slow at first. Their oars hit each other.",
+        "Their captain sang a rowing song. Everyone rowed to the beat.",
+        "Now the boat flew across the water!",
+        "Kannan's team crossed the line first. Everyone cheered!",
+        "\"We won because we rowed together,\" said Kannan."
+      ],
+      "moral": "Working together, in time, makes a team strong.",
+      "questions": [
+        "Where is the boat race?",
+        "Why was the team slow at first?",
+        "How did the song help?",
+        "When do you work as a team?"
+      ]
+    },
+    {
+      "id": "ukg-song-traffic",
+      "title": "The Traffic Light Song (Action Song)",
+      "emoji": "🚦",
+      "theme": "Action song · Road safety",
+      "minutes": 1,
+      "pages": [
+        "Red light, red light, stop, stop, stop! ✋",
+        "Yellow light, yellow light, wait, wait, wait! ⏳",
+        "Green light, green light, go, go, go! 🟢",
+        "But first look right, and left, and right again! 👀",
+        "Hold a grown-up's hand, and cross at the zebra crossing. 🦓"
+      ],
+      "moral": "Always cross the road safely with a grown-up.",
+      "questions": [
+        "What does red light mean?",
+        "What do we do at yellow?",
+        "Where should we cross the road?"
+      ]
+    },
+    {
+      "id": "ukg-water-drop",
+      "title": "Tippy the Water Drop",
+      "emoji": "💧",
+      "theme": "Water · Science",
+      "minutes": 3,
+      "pages": [
+        "Tippy was a little water drop in the sea.",
+        "The warm sun shone on Tippy. She became light and floated up, up, up into the sky.",
+        "In the sky, Tippy met many other drops. Together they made a big grey cloud.",
+        "The cloud became heavy. Pitter, patter! Tippy fell down as rain.",
+        "She fell on a mango tree and gave it a drink.",
+        "Then she ran into a little stream, and back to the river.",
+        "The river carried Tippy back to the sea.",
+        "\"What a trip!\" said Tippy. \"Let's go again!\""
+      ],
+      "moral": "Water goes round and round: sea, cloud, rain, river, sea. Let us save every drop.",
+      "questions": [
+        "Where did Tippy live first?",
+        "What made Tippy float up?",
+        "Where did Tippy fall?",
+        "How can we save water?"
+      ]
+    }
+  ],
+  "Class 1": [
+    {
+      "id": "c1-banyan",
+      "title": "The Kind Banyan Tree",
+      "emoji": "🌳",
+      "theme": "Nature · Kindness",
+      "minutes": 3,
+      "pages": [
+        "At the edge of the village stood a big banyan tree.",
+        "Birds built nests in its branches. Children played on its swinging roots.",
+        "One hot afternoon, a tired farmer sat under it. The shade was cool and soft.",
+        "Some men came with an axe. \"Let us cut this old tree for wood,\" they said.",
+        "The children held hands around the tree. \"Please don't! This tree is our friend,\" they cried.",
+        "The men looked at the birds, the swings and the resting farmer.",
+        "They put down the axe and planted a new sapling beside the old tree instead."
+      ],
+      "moral": "Trees give us shade, homes for birds and fresh air. Let us protect them.",
+      "questions": [
+        "Who lived in the banyan tree?",
+        "What did the children do?",
+        "What did the men plant?"
+      ]
+    },
+    {
+      "id": "c1-lost-shoe",
+      "title": "Chikku's Lost Shoe",
+      "emoji": "👟",
+      "theme": "Responsibility",
+      "minutes": 2,
+      "pages": [
+        "Chikku could not find his left shoe. The school van was coming!",
+        "He looked under the bed. Only a sock.",
+        "He looked behind the door. Only a ball.",
+        "Then he saw his dog, Bruno, wagging his tail in the garden. Next to him was the shoe!",
+        "Chikku laughed and gave Bruno a hug.",
+        "That evening, Chikku made a shoe rack from an old box. \"Now my shoes have a home,\" he said."
+      ],
+      "moral": "Keep your things in their place and you will always find them.",
+      "questions": [
+        "What was Chikku looking for?",
+        "Who had the shoe?",
+        "What did Chikku make?"
+      ]
+    },
+    {
+      "id": "c1-hindi-chidiya",
+      "title": "चिड़िया का घोंसला",
+      "emoji": "🐦",
+      "theme": "Hindi · Care",
+      "minutes": 2,
+      "pages": [
+        "पेड़ पर एक छोटी चिड़िया रहती थी।",
+        "उसने तिनकों से एक सुंदर घोंसला बनाया।",
+        "एक दिन तेज़ हवा चली। घोंसला नीचे गिर गया।",
+        "मीना ने घोंसला उठाया और धीरे से पेड़ पर रख दिया।",
+        "चिड़िया ने चीं-चीं करके मीना को धन्यवाद कहा।"
+      ],
+      "moral": "पशु-पक्षियों की मदद करो। (Help birds and animals.)",
+      "questions": [
+        "चिड़िया ने घोंसला किससे बनाया?",
+        "घोंसला क्यों गिरा?",
+        "मीना ने क्या किया?"
+      ]
+    }
+  ],
+  "Class 2": [
+    {
+      "id": "c2-tap",
+      "title": "The Dripping Tap",
+      "emoji": "🚰",
+      "theme": "Saving water",
+      "minutes": 3,
+      "pages": [
+        "Drip, drip, drip! The tap in Anu's school was leaking.",
+        "Anu counted the drops. In one minute, the little bucket under it was already wet.",
+        "\"If it drips all day, a whole bucket of water will be wasted,\" said her teacher.",
+        "Anu wrote a note: 'Please fix our tap. Water is precious.'",
+        "She gave it to the headmistress. The next day, a plumber came and fixed the tap.",
+        "Anu made posters for every class: 'Close the tap. Save every drop.'",
+        "At the assembly, the headmistress said, \"Thank you, Anu, for being a water hero!\""
+      ],
+      "moral": "Every drop counts. Close taps and tell a grown-up about leaks.",
+      "questions": [
+        "What was wrong with the tap?",
+        "What did Anu write?",
+        "What did the posters say?"
+      ]
+    },
+    {
+      "id": "c2-market",
+      "title": "A Day at the Market",
+      "emoji": "🛒",
+      "theme": "Money · Maths",
+      "minutes": 3,
+      "pages": [
+        "Ravi went to the vegetable market with his grandfather.",
+        "Tomatoes cost 30 rupees, onions 20 rupees and a bunch of spinach 10 rupees.",
+        "\"Can you add them for me?\" asked Grandpa.",
+        "Ravi counted on his fingers: 30 and 20 make 50, and 10 more makes 60.",
+        "Grandpa gave the shopkeeper a 100-rupee note. \"How much change will we get?\" he asked.",
+        "Ravi thought hard. \"100 take away 60 is 40 rupees!\"",
+        "The shopkeeper smiled and gave Ravi a shiny guava for his sharp brain."
+      ],
+      "moral": "Maths helps us every day, even at the market.",
+      "questions": [
+        "What did they buy?",
+        "How much did it cost in all?",
+        "How much change did they get?"
+      ]
+    }
+  ],
+  "Class 3": [
+    {
+      "id": "c3-map",
+      "title": "The Map to Grandma's House",
+      "emoji": "🗺️",
+      "theme": "Directions · Maps",
+      "minutes": 4,
+      "pages": [
+        "Leela was visiting her grandmother in Thrissur for the summer holidays.",
+        "Grandma gave her a map she had drawn. \"Can you find the temple pond?\" she asked.",
+        "The map showed the house, a big banyan tree, the school and the pond. An arrow pointed to North.",
+        "Leela stood at the gate. The sun was rising in front of her, so she was facing East.",
+        "\"North must be on my left,\" she said, and walked past the banyan tree.",
+        "She turned right at the school and there was the pond, with lotus flowers floating on it!",
+        "Leela drew a star on the map. \"I found it!\" she told Grandma proudly.",
+        "That evening they drew a new map together, with their favourite places on it."
+      ],
+      "moral": "Maps and directions help us find our way.",
+      "questions": [
+        "Where does the sun rise?",
+        "Which way was North for Leela?",
+        "What was floating on the pond?",
+        "Draw a map of your home."
+      ]
+    },
+    {
+      "id": "c3-compost",
+      "title": "The Magic of Compost",
+      "emoji": "🪱",
+      "theme": "Waste · Environment",
+      "minutes": 4,
+      "pages": [
+        "Kiran's family threw all their waste into one big bin. It smelled bad and flies buzzed around it.",
+        "At school, Kiran learned about wet waste and dry waste. \"Wet waste can become food for plants!\" said his teacher.",
+        "At home, Kiran put two bins in the kitchen: green for vegetable peels, blue for paper and plastic.",
+        "Every day, he emptied the green bin into a pot in the garden and covered it with dry leaves and soil.",
+        "Tiny earthworms came. Slowly, the peels turned into dark, crumbly compost.",
+        "Kiran mixed the compost into the soil of his tomato plants.",
+        "A month later, the plants were full of red tomatoes. Amma made a delicious rasam with them.",
+        "\"Our waste made our food!\" laughed Kiran. Now his whole building sorts its waste."
+      ],
+      "moral": "Sort waste into wet and dry. Wet waste can become compost for plants.",
+      "questions": [
+        "Why did the bin smell?",
+        "Which waste goes in the green bin?",
+        "What did the compost help to grow?",
+        "How can you reduce waste at home?"
+      ]
+    },
+    {
+      "id": "c3-honest",
+      "title": "The Honest Auto Driver",
+      "emoji": "🛺",
+      "theme": "Honesty",
+      "minutes": 3,
+      "pages": [
+        "Mr. Joseph drove an auto-rickshaw in Kochi.",
+        "One rainy day, a lady got down at the railway station and hurried away.",
+        "Later, Mr. Joseph saw a bag on the back seat. Inside were a purse, a phone and train tickets.",
+        "He drove back to the station and looked everywhere. Then he went to the police help desk.",
+        "The lady came running. \"My bag! My tickets!\" she cried. She was very worried.",
+        "Mr. Joseph handed it back. Nothing was missing.",
+        "The police officer said, \"You are an example for everyone.\" The newspaper printed his photo the next day."
+      ],
+      "moral": "Honesty is always the best choice, even when no one is watching.",
+      "questions": [
+        "What did Mr. Joseph find?",
+        "Where did he take the bag?",
+        "Why is honesty important?"
+      ]
+    }
+  ]
+}

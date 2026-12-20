@@ -1,0 +1,50 @@
+# Per-IP request limits, shared by all backend replicas.
+limit_req_zone $binary_remote_addr zone=api:10m rate=10r/s;
+limit_req_zone $binary_remote_addr zone=signin:10m rate=10r/m;
+
+server {
+    listen 80;
+    server_name _;
+    root /usr/share/nginx/html;
+    index index.html;
+
+    add_header X-Content-Type-Options nosniff always;
+    add_header X-Frame-Options SAMEORIGIN always;
+    add_header Referrer-Policy strict-origin-when-cross-origin always;
+
+    gzip on;
+    gzip_types text/css application/javascript application/json image/svg+xml model/gltf-binary;
+
+    # Docker's DNS: "backend" resolves to every replica. Using a variable makes nginx look it up
+    # again every 10 s, so requests are spread over all replicas, including ones added later.
+    resolver 127.0.0.11 valid=10s ipv6=off;
+    set $backend_upstream ${BACKEND_URL};
+
+    location = /api/auth/login    { limit_req zone=signin burst=5 nodelay; include /etc/nginx/conf.d/api_proxy.inc; }
+    location = /api/auth/register { limit_req zone=signin burst=5 nodelay; include /etc/nginx/conf.d/api_proxy.inc; }
+
+    # The UI only forwards /api to the Go backend. It never talks to the LLM or the database.
+    location /api/ {
+        limit_req zone=api burst=40 nodelay;
+        include /etc/nginx/conf.d/api_proxy.inc;
+    }
+
+    location /models/ {
+        expires 7d;
+        add_header Cache-Control "public";
+        try_files $uri =404;
+    }
+
+    # Vite puts hashed files in /assets, so they can be cached for a long time.
+    location /assets/ {
+        expires 1y;
+        add_header Cache-Control "public, immutable";
+        try_files $uri =404;
+    }
+
+    # Single-page app: every other path serves index.html (never cached, so updates show at once).
+    location / {
+        add_header Cache-Control "no-cache";
+        try_files $uri $uri/ /index.html;
+    }
+}
